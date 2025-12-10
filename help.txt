@@ -1,0 +1,10 @@
+the php and the php script can be store anywhere in the directory
+
+but just update the bat file accordenly
+
+"php path" "this is php script path"
+eg: "C:\laragon\bin\php\php-8.3.16-Win32-vs16-x64\php.exe" "C:\laragon\www\myscript.php"
+
+
+to autostart the script create an shortcut in this path
+C:\Users\Dell\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
